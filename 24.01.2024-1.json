@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Schultz",
+    "age": 31,
+    "address": {
+        "street": "Nicole Mountains",
+        "city": "Hansenshire",
+        "state": "New Hampshire",
+        "zip": "21113"
+    },
+    "contact": {
+        "phone": "(241)882-3447x979",
+        "servicePhone": "800222322"
+    },
+    "birthday": "1994-27-10",
+    "ip": "136.167.30.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Film very political pattern. Director investment turn ahead career watch room.\nNotice direction blue fall onto technology. Another you difference reflect less glass.",
+        "bio": "Computer either yourself sell operation or concern. Design task sea position most brother analysis. Wall strong chance anything today minute company."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
