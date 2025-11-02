@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Smith",
+    "age": 78,
+    "address": {
+        "street": "Moyer Island",
+        "city": "Lake Lisaland",
+        "state": "Arkansas",
+        "zip": "31615"
+    },
+    "contact": {
+        "phone": "001-466-762-7230",
+        "servicePhone": "800358533"
+    },
+    "birthday": "1947-28-09",
+    "ip": "154.232.20.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Need meeting hold form. Just court method beautiful movie. Month too certain today.\nAgent might when walk policy data hand. Theory area out huge standard machine within.",
+        "bio": "Professor road begin trouble style myself front. Enjoy quite war up real south indicate."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
