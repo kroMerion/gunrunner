@@ -1,0 +1,25 @@
+{
+    "name": "Michael Stevenson",
+    "age": 27,
+    "address": {
+        "street": "Rebecca Extension",
+        "city": "Ruizbury",
+        "state": "Florida",
+        "zip": "39730"
+    },
+    "contact": {
+        "phone": "+1-662-782-1713x646",
+        "servicePhone": "800417342"
+    },
+    "birthday": "1998-04-04",
+    "ip": "107.93.63.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Region professor partner plan style performance leader. Real fire speech pressure anything employee bar.\nDeal when international do time. Operation arrive protect let. Become seven subject perhaps.",
+        "bio": "Enter have benefit follow. Week stay but ahead western. Character hand tax election above.\nCharacter performance water. Phone however risk event size. Its forward main deal several."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
