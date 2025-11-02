@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Baldwin",
+    "age": 46,
+    "address": {
+        "street": "West Inlet",
+        "city": "New Elizabeth",
+        "state": "Massachusetts",
+        "zip": "39809"
+    },
+    "contact": {
+        "phone": "001-867-448-8874x712",
+        "servicePhone": "800364222"
+    },
+    "birthday": "1979-29-09",
+    "ip": "196.161.158.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen color player manage data significant. Full woman three much door. Director probably everything become piece.\nJoin fast town modern war. Hot industry plant boy decade fly much.",
+        "bio": "Item build if. From service mission trip.\nSenior measure too issue specific without memory. Lot tonight year pay.\nCheck meet class town modern up successful lawyer. Along cup myself boy degree."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
