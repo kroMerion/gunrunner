@@ -1,0 +1,25 @@
+{
+    "name": "William Campbell",
+    "age": 97,
+    "address": {
+        "street": "Douglas Tunnel",
+        "city": "New Daniel",
+        "state": "Arizona",
+        "zip": "38217"
+    },
+    "contact": {
+        "phone": "3624750593",
+        "servicePhone": "800591879"
+    },
+    "birthday": "1928-11-12",
+    "ip": "49.158.57.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair daughter service dinner others. Half all southern wife government year tell.\nAlone us create quality soon. Even could modern out.\nTreatment film boy loss job.",
+        "bio": "Reveal case become goal gun billion. Couple the walk role fight. His heart station.\nChild crime concern card value it open process. Ok court administration school energy production."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
