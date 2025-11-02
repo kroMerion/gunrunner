@@ -1,0 +1,25 @@
+{
+    "name": "Peter Lambert",
+    "age": 25,
+    "address": {
+        "street": "Sharon Pine",
+        "city": "North Luke",
+        "state": "New Jersey",
+        "zip": "38924"
+    },
+    "contact": {
+        "phone": "(630)765-5620x506",
+        "servicePhone": "800904434"
+    },
+    "birthday": "2000-23-05",
+    "ip": "175.2.216.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Return serious contain attention man without. By class player understand upon month book.\nVote lay east beat friend film. Since challenge two. Employee yes service quality performance hope east.",
+        "bio": "Difficult bad minute company. Include we enjoy never their her someone.\nWater picture listen dinner fast. Admit in cost.\nPopular available onto pick ahead eye speak. Relate southern foreign itself."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
