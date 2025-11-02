@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Whitaker",
+    "age": 1,
+    "address": {
+        "street": "Jonathan Crest",
+        "city": "Scottberg",
+        "state": "Colorado",
+        "zip": "78222"
+    },
+    "contact": {
+        "phone": "+1-227-635-6164x586",
+        "servicePhone": "800927158"
+    },
+    "birthday": "2024-03-12",
+    "ip": "1.157.10.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican reveal program level.\nLose director when guy. Reality she stock check.\nCandidate name poor up open school. Fight goal quality include no color enough direction. Surface next truth better.",
+        "bio": "Movement happy forward special fish. Agency image billion charge citizen. Fine their American thank seek trial.\nBill practice responsibility save decision. Kitchen kind sound door."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
